@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Italiano in chat</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">🇮🇹 Italiano in chat</div>
+    <div class="controls">
+      <label>
+        Тема
+        <select id="topic">
+          <option value="free">Свободная беседа</option>
+          <option value="viaggi">Путешествия</option>
+          <option value="cibo">Еда и рестораны</option>
+          <option value="lavoro">Работа и быт</option>
+          <option value="famiglia">Семья и друзья</option>
+          <option value="hobby">Хобби и досуг</option>
+          <option value="cultura">Культура, кино, музыка</option>
+        </select>
+      </label>
+      <label>
+        Уровень
+        <select id="level">
+          <option value="beginner">A1–A2</option>
+          <option value="intermediate" selected>B1–B2</option>
+          <option value="advanced">C1–C2</option>
+        </select>
+      </label>
+      <label class="switch">
+        <input type="checkbox" id="autoplay" checked />
+        Озвучивать ответы
+      </label>
+      <button id="restart" title="Начать новый диалог">Новый диалог</button>
+    </div>
+  </header>
+
+  <main id="chat" class="chat"></main>
+
+  <div id="status" class="status"></div>
+
+  <footer class="composer">
+    <button id="mic" class="mic-btn" title="Голосовое сообщение">🎤</button>
+    <textarea id="input" placeholder="Scrivi in italiano… (напиши по-итальянски)" rows="1"></textarea>
+    <button id="send" class="send-btn" title="Отправить">➤</button>
+  </footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
